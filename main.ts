@@ -9,7 +9,7 @@
 // only, least total CPU wins. When no /input file exists (the listing's
 // public sample check), it reads stdin and writes stdout instead.
 //
-// Speed: one latin1 read, one split on the exact separator class the kit
+// Speed notes: one latin1 read, one split on the exact separator class the kit
 // guarantees, counting in a Map (a plain object would miscount the word
 // "constructor"), then a single pass over the distinct words keeping only
 // the best ten by insertion -- no sorting of every distinct word, and ties
